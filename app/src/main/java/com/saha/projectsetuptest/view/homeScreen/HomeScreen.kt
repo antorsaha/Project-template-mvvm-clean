@@ -58,9 +58,6 @@ fun HomeScreen() {
                 Spacer(modifier = Modifier.height(8.dp))
                 Text(text = "_id: ${user.id}")
                 Text(text = "Name: ${user.name}")
-                Text(text = "Phone: ${user.phoneNumber}")
-                Text(text = "Email: ${user.email}")
-                Text(text = "Address: ${user.address}")
             }
 
         }
