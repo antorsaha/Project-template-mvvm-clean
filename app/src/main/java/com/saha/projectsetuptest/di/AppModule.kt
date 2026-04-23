@@ -1,0 +1,24 @@
+package com.saha.projectsetuptest.di
+
+import com.saha.projectsetuptest.domain.repository.Repo
+import com.saha.projectsetuptest.domain.usecase.GetHomeMessageUseCase
+import com.saha.projectsetuptest.domain.usecase.GetUserDataUseCase
+import com.saha.projectsetuptest.repo.RepoImpl
+import com.saha.projectsetuptest.view.homeScreen.HomeScreenViewModel
+import org.koin.core.module.dsl.viewModelOf
+import org.koin.dsl.module
+
+val dataModule = module {
+
+    single<Repo> { RepoImpl(get()) }
+
+}
+
+val domainModule = module {
+    factory { GetHomeMessageUseCase(get()) }
+    factory { GetUserDataUseCase(get()) }
+}
+
+val viewModelModule = module {
+    viewModelOf(::HomeScreenViewModel)
+}
