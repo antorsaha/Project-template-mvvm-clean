@@ -1,4 +1,4 @@
-package com.saha.projectsetuptest.view.homeScreen
+package com.saha.projectsetuptest.ui.screens.homeScreen
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -13,7 +13,7 @@ import androidx.compose.runtime.Composable
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.saha.projectsetuptest.Greeting
+import com.saha.projectsetuptest.ui.activity.Greeting
 import org.koin.androidx.compose.koinViewModel
 
 @Composable

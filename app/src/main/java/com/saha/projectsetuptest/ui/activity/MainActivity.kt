@@ -1,4 +1,4 @@
-package com.saha.projectsetuptest
+package com.saha.projectsetuptest.ui.activity
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -9,7 +9,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.saha.projectsetuptest.ui.theme.ProjectSetupTestTheme
-import com.saha.projectsetuptest.view.homeScreen.HomeScreen
+import com.saha.projectsetuptest.ui.screens.homeScreen.HomeScreen
 
 class MainActivity : ComponentActivity() {
 

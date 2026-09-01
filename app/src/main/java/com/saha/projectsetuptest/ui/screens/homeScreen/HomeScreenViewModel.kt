@@ -1,4 +1,4 @@
-package com.saha.projectsetuptest.view.homeScreen
+package com.saha.projectsetuptest.ui.screens.homeScreen
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
