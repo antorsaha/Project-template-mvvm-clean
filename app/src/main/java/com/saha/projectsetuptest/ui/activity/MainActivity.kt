@@ -8,8 +8,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.saha.projectsetuptest.ui.navigation.AppNavHost
 import com.saha.projectsetuptest.ui.theme.ProjectSetupTestTheme
-import com.saha.projectsetuptest.ui.screens.homeScreen.HomeScreen
 
 class MainActivity : ComponentActivity() {
 
@@ -18,7 +18,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             ProjectSetupTestTheme {
-                HomeScreen()
+                AppNavHost()
             }
         }
     }

@@ -6,6 +6,8 @@ import com.saha.projectsetuptest.domain.model.AppResult
 import com.saha.projectsetuptest.domain.model.User
 import com.saha.projectsetuptest.domain.usecase.GetHomeMessageUseCase
 import com.saha.projectsetuptest.domain.usecase.GetUserDataUseCase
+import com.saha.projectsetuptest.ui.navigation.AppNavigator
+import com.saha.projectsetuptest.ui.navigation.AppRoute
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -14,7 +16,8 @@ import kotlinx.coroutines.launch
 
 class HomeScreenViewModel(
     private val getHomeMessageUseCase: GetHomeMessageUseCase,
-    private val getUserDataUseCase: GetUserDataUseCase
+    private val getUserDataUseCase: GetUserDataUseCase,
+    private val navigator: AppNavigator
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(HomeScreenUiState())
@@ -22,6 +25,10 @@ class HomeScreenViewModel(
 
     init {
         loadMessage()
+    }
+
+    fun onOpenSecond() {
+        navigator.navigate(AppRoute.Second)
     }
 
     private fun loadMessage() {

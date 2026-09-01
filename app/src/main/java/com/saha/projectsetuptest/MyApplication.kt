@@ -3,6 +3,7 @@ package com.saha.projectsetuptest
 import android.app.Application
 import com.saha.projectsetuptest.di.dataModule
 import com.saha.projectsetuptest.di.domainModule
+import com.saha.projectsetuptest.di.navigationModule
 import com.saha.projectsetuptest.di.networkModule
 import com.saha.projectsetuptest.di.viewModelModule
 import org.koin.android.ext.koin.androidContext
@@ -19,7 +20,8 @@ class MyApplication : Application() {
                 networkModule,
                 dataModule,
                 domainModule,
-                viewModelModule
+                viewModelModule,
+                navigationModule
             )
         }
     }

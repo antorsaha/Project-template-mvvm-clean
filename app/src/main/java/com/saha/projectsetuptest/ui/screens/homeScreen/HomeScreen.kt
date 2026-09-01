@@ -6,11 +6,13 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.compose.dropUnlessResumed
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.saha.projectsetuptest.ui.activity.Greeting
@@ -58,6 +60,15 @@ fun HomeScreen() {
                 Spacer(modifier = Modifier.height(8.dp))
                 Text(text = "_id: ${user.id}")
                 Text(text = "Name: ${user.name}")
+            }
+
+            Spacer(modifier = Modifier.height(16.dp))
+            Button(
+                onClick = dropUnlessResumed {
+                    viewModel.onOpenSecond()
+                }
+            ) {
+                Text(text = "Go to second screen (ViewModel)")
             }
 
         }
